@@ -88,7 +88,7 @@ Worked as a QA Engineer and ERP Trainer
 1. Leela: Hotel Management & Booking Platform 
 
 Contributions: 
-Working As a Full Stack developer & QA Engineer.
+Working As a Full Stack developer.
 
 * Develop and maintain production frontend features using Next.js, TypeScript, Tailwind.
 * Fixing functional and UI bugs across booking, room listing, guest details and booking management workflows.
@@ -112,6 +112,7 @@ worked As a Frontend Developer
 * Improved page presentation and responsiveness while aligning website layouts with design specifications.
 
 3. Aangan: Learning Management & Communication Platform
+4. DRDA GOA
 
 Contributions: 
 Working As a QA Engineer.
